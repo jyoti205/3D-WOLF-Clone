@@ -27,15 +27,15 @@ const Dog = () => {
     actions["Take 001"].play()
   }, [actions])
 
-  const [normalMap, sampleMatCap] = (useTexture(["/models/dog_normals.jpg", "/matcap/mat-2.png", "/models/branches_diffuse.jpeg", "/models/branches_normals.jpeg"]))
+  const [normalMap, sampleMatCap] = (useTexture(["/public/dog_normals.jpg", "/matcap/mat-2.png", "/public/branches_diffuse.jpeg", "/public/branches_normals.jpeg"]))
     .map(texture => {
       texture.flipY = false
       texture.colorSpace = THREE.SRGBColorSpace
       return texture
     })
 
-  const [branchMap, branchNormalMap] = (useTexture(["/models/branches_diffuse.jpeg",
-    "/models/branches_normals.jpeg"]))
+  const [branchMap, branchNormalMap] = (useTexture(["/public/branches_diffuse.jpeg",
+    "/public/branches_normals.jpeg"]))
 
     .map(texture => {
       texture.colorSpace = THREE.SRGBColorSpace

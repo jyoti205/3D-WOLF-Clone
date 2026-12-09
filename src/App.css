@@ -31,7 +31,7 @@ section {
   top: 0;
   left: 0;
   z-index: -1;
-  background-image: url(public/models/background-l.png);
+  background-image: url(/background-l.png);
   background-repeat: no-repeat;
   background-size: cover;
   transition: all 0.3s linear;
@@ -157,6 +157,20 @@ section {
 
 main:has(#section-2 .title:hover) #canvas-elem::after {
 opacity: 0;
+}
+
+.images {
+  position: fixed;
+  min-height: 100%;
+  width: 100%;
+  top: 0;
+  left: 0;
+
+  img {
+    height: 100%;
+    width: 100%;
+    object-fit: cover;
+  }
 }
 
 

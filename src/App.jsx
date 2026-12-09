@@ -8,6 +8,17 @@ function App() {
     <>
       <main>
 
+        <div className="images">
+          <img src="/tommorowland.png" alt="" />
+          <img src="/navy-pier.png" alt="" />
+          <img src="/msi-schicago.png" alt="" />
+          <img src="/phone.png" alt="" />
+          <img src="/kikk" alt="" />
+          <img src="/kennedy" alt="" />
+          <img src="/opera" alt="" />
+          
+        </div>
+
         <Canvas 
         id="canvas-elem"
           style={{
@@ -111,7 +122,7 @@ function App() {
 
 
         </section>
-        
+
         <section id="section-3"></section>
 
       </main>
