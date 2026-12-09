@@ -108,3 +108,33 @@ section {
 
 }
 
+#section-2 {
+  .titles {
+    display: flex;
+    flex-direction: column;
+    padding-left: 10rem;
+    padding-block: 10rem;
+    
+    .title {
+      display: flex;
+      gap: 4rem;
+      opacity: 0.5;
+      padding-block: 1.4rem;
+
+      h1 {
+        font-size: 4.5rem;
+        font-weight: 100;
+        line-height: 1;
+      }
+
+      small {
+        margin-top: 0.6rem;
+        font-size: 0.5rem;
+      }
+    }
+  }
+}
+
+
+
+
