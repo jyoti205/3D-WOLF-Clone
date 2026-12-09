@@ -23,6 +23,20 @@ section {
   z-index: 2;
 }
 
+#canvas-elem::after {
+  content: "";
+  height: 100%;
+  width: 100%;
+  position: absolute;
+  top: 0;
+  left: 0;
+  z-index: -1;
+  background-image: url(public/models/background-l.png);
+  background-repeat: no-repeat;
+  background-size: cover;
+  transition: all 0.3s linear;
+}
+
 #section-1 {
 
   --gap: 5rem;
@@ -118,8 +132,10 @@ section {
     .title {
       display: flex;
       gap: 4rem;
-      opacity: 0.5;
+      opacity: 0.3;
       padding-block: 1.4rem;
+      transition: all 0.3s linear;
+      cursor: pointer;
 
       h1 {
         font-size: 4.5rem;
@@ -132,9 +148,16 @@ section {
         font-size: 0.5rem;
       }
     }
+
+    .title:hover {
+      opacity: 1;
+    }
   }
 }
 
+main:has(#section-2 .title:hover) #canvas-elem::after {
+opacity: 0;
+}
 
 
 

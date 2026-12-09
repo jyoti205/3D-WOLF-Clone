@@ -8,16 +8,18 @@ function App() {
     <>
       <main>
 
-        <Canvas style={{
+        <Canvas 
+        id="canvas-elem"
+          style={{
           height: "100vh",
           width: "100vw",
           position: "fixed",
           top: 0,
           left: 0,
           zIndex: 1,
-          backgroundImage: "url(public/models/background-l.png)",
-          backgroundRepeat: "no-repeat",
-          backgroundSize: "cover",
+          // backgroundImage: "url(public/models/background-l.png)",
+          // backgroundRepeat: "no-repeat",
+          // backgroundSize: "cover",
         }}>
           <Dog />
         </Canvas>
@@ -109,6 +111,7 @@ function App() {
 
 
         </section>
+        
         <section id="section-3"></section>
 
       </main>
