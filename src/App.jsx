@@ -9,13 +9,13 @@ function App() {
       <main>
 
         <div className="images">
-          <img id = 'tommorowland' src="/tommorowland.png" alt="" />
+          <img id = 'tomorrowland' src="/tommorowland.png" alt="" />
           <img id = 'navy-pier' src="/navy-pier.png" alt="" />
-          <img id = 'msi-schicago' src="/msi-schicago.png" alt="" />
+          <img id = 'msi-schicago' src="/msi-chicago.png" alt="" />
           <img id = 'phone' src="/phone.png" alt="" />
-          <img id = 'kikk' src="/kikk" alt="" />
-          <img id = 'kennedy' src="/kennedy" alt="" />
-          <img id = 'opera' src="/opera" alt="" />
+          <img id = 'kikk' src="/kikk.png" alt="" />
+          <img id = 'kennedy' src="/kennedy.png" alt="" />
+          <img id = 'opera' src="/opera.png" alt="" />
           
         </div>
 
@@ -88,7 +88,7 @@ function App() {
 
         <section id="section-2">
           <div className="titles">
-            <div img-title = 'tommorowland' className="title">
+            <div img-title = 'tomorrowland' className="title">
               <small>2020 - ONGOING</small>
               <h1>Tomorrowland</h1>
             </div>
