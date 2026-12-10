@@ -9,13 +9,13 @@ function App() {
       <main>
 
         <div className="images">
-          <img src="/tommorowland.png" alt="" />
-          <img src="/navy-pier.png" alt="" />
-          <img src="/msi-schicago.png" alt="" />
-          <img src="/phone.png" alt="" />
-          <img src="/kikk" alt="" />
-          <img src="/kennedy" alt="" />
-          <img src="/opera" alt="" />
+          <img id = 'tommorowland' src="/tommorowland.png" alt="" />
+          <img id = 'navy-pier' src="/navy-pier.png" alt="" />
+          <img id = 'msi-schicago' src="/msi-schicago.png" alt="" />
+          <img id = 'phone' src="/phone.png" alt="" />
+          <img id = 'kikk' src="/kikk" alt="" />
+          <img id = 'kennedy' src="/kennedy" alt="" />
+          <img id = 'opera' src="/opera" alt="" />
           
         </div>
 
@@ -88,32 +88,37 @@ function App() {
 
         <section id="section-2">
           <div className="titles">
-            <div className="title">
+            <div img-title = 'tommorowland' className="title">
               <small>2020 - ONGOING</small>
               <h1>Tomorrowland</h1>
             </div>
 
-            <div className="title">
+            <div img-title = 'navy-pier' className="title">
               <small>2020 - ONGOING</small>
               <h1>Navy Pier</h1>
             </div>
 
-            <div className="title">
+            <div img-title = 'msi-schicago' className="title">
               <small>2020 - ONGOING</small>
               <h1>MSI Chicago</h1>
             </div>
 
-            <div className="title">
+            <div img-title = 'phone' className="title">
               <small>2020 - ONGOING</small>
               <h1>This Was Louise's Phone</h1>
             </div>
 
-            <div className="title">
+            <div img-title = 'kikk' className="title">
               <small>2020 - ONGOING</small>
               <h1>KIKK Festival 2018</h1>
             </div>
 
-            <div className="title">
+            <div img-title = 'kennedy' className="title">
+              <small>2020 - ONGOING</small>
+              <h1>The Kennedy Center</h1>
+            </div>
+
+            <div img-title = 'opera' className="title">
               <small>2020 - ONGOING</small>
               <h1>Royal Opera Of Wallonia</h1>
             </div>
